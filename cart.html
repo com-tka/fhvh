@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلة التسوق | بالطو</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="futuristic-header">
+        <!-- نفس الهيدر من index.html -->
+           <div class="container">
+            <div class="logo">
+                <span class="logo-icon"><i class="fas fa-atom"></i></span>
+                <span class="logo-text">بالطو</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="products.html">منتجاتنا</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+                <button class="cart-btn"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="cart-page">
+        <div class="container">
+            <h1 class="page-title">سلة التسوق</h1>
+            <div class="cart-grid">
+                <div class="cart-items">
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="https://via.placeholder.com/150x200?text=بالطو+طبي" alt="بالطو طبي أبيض">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title">بالطو طبي - أبيض</h3>
+                            <div class="item-price">199 ر.س</div>
+                            <div class="item-options">
+                                <span>اللون: أبيض</span>
+                                <span>المقاس: M</span>
+                            </div>
+                            <div class="item-actions">
+                                <div class="quantity-selector">
+                                    <button class="quantity-btn minus"><i class="fas fa-minus"></i></button>
+                                    <input type="number" value="1" min="1">
+                                    <button class="quantity-btn plus"><i class="fas fa-plus"></i></button>
+                                </div>
+                                <button class="remove-item-btn"><i class="fas fa-trash"></i> إزالة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="https://via.placeholder.com/150x200?text=بالطو+جامعي" alt="بالطو أكاديمي رمادي">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title">بالطو أكاديمي - رمادي</h3>
+                            <div class="item-price">179 ر.س</div>
+                            <div class="item-options">
+                                <span>اللون: رمادي</span>
+                                <span>المقاس: L</span>
+                            </div>
+                            <div class="item-actions">
+                                <div class="quantity-selector">
+                                    <button class="quantity-btn minus"><i class="fas fa-minus"></i></button>
+                                    <input type="number" value="1" min="1">
+                                    <button class="quantity-btn plus"><i class="fas fa-plus"></i></button>
+                                </div>
+                                <button class="remove-item-btn"><i class="fas fa-trash"></i> إزالة</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="cart-summary">
+                    <h3>ملخص الطلب</h3>
+                    <div class="summary-details">
+                        <div class="summary-row">
+                            <span>المجموع الفرعي</span>
+                            <span>378 ر.س</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>التوصيل</span>
+                            <span>25 ر.س</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>الخصم</span>
+                            <span class="discount">-20 ر.س</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>المجموع الكلي</span>
+                            <span>383 ر.س</span>
+                        </div>
+                    </div>
+                    <button class="checkout-btn">إتمام الشراء</button>
+                    <div class="continue-shopping">
+                        <a href="products.html"><i class="fas fa-arrow-left"></i> متابعة التسوق</a>
+                    </div>
+                    <div class="payment-methods">
+                        <h4>طرق الدفع المتاحة</h4>
+                        <div class="payment-icons">
+                            <i class="fab fa-cc-visa"></i>
+                            <i class="fab fa-cc-mastercard"></i>
+                            <i class="fab fa-cc-paypal"></i>
+                            <i class="fas fa-money-bill-wave"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="futuristic-footer">
+        <!-- نفس تذييل الصفحة من index.html -->
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حسابي | بالطو</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="futuristic-header">
+        <!-- نفس الهيدر من الصفحة الرئيسية -->
+           <div class="container">
+            <div class="logo">
+                <span class="logo-icon"><i class="fas fa-atom"></i></span>
+                <span class="logo-text">بالطو</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="products.html">منتجاتنا</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+                <button class="cart-btn"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="account-section">
+        <div class="container">
+            <div class="account-grid">
+                <div class="account-sidebar">
+                    <div class="account-info">
+                        <div class="account-avatar">
+                            <img src="https://via.placeholder.com/150" alt="صورة المستخدم">
+                        </div>
+                        <h3>محمد أحمد</h3>
+                        <p>mohamed@example.com</p>
+                    </div>
+                    <nav class="account-menu">
+                        <ul>
+                            <li class="active"><a href="account.html"><i class="fas fa-user"></i> معلومات الحساب</a></li>
+                            <li><a href="orders.html"><i class="fas fa-shopping-bag"></i> طلباتي</a></li>
+                            <li><a href="addresses.html"><i class="fas fa-map-marker-alt"></i> العناوين</a></li>
+                            <li><a href="wishlist.html"><i class="fas fa-heart"></i> المفضلة</a></li>
+                            <li><a href="settings.html"><i class="fas fa-cog"></i> الإعدادات</a></li>
+                            <li><a href="logout.html"><i class="fas fa-sign-out-alt"></i> تسجيل الخروج</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="account-content">
+                    <h2>معلومات الحساب</h2>
+                    <form class="account-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>الاسم الأول</label>
+                                <input type="text" value="محمد">
+                            </div>
+                            <div class="form-group">
+                                <label>اسم العائلة</label>
+                                <input type="text" value="أحمد">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>البريد الإلكتروني</label>
+                            <input type="email" value="mohamed@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label>رقم الهاتف</label>
+                            <input type="tel" value="+966501234567">
+                        </div>
+                        <div class="form-group">
+                            <label>تاريخ الميلاد</label>
+                            <input type="date" value="1990-01-01">
+                        </div>
+                        <button type="submit" class="save-btn">حفظ التغييرات</button>
+                    </form>
+                    
+                    <div class="account-orders">
+                        <h3>آخر الطلبات</h3>
+                        <div class="orders-list">
+                            <div class="order-item">
+                                <div class="order-header">
+                                    <div class="order-id">#12345</div>
+                                    <div class="order-date">15 يونيو 2023</div>
+                                    <div class="order-status delivered">تم التوصيل</div>
+                                    <div class="order-total">383 ر.س</div>
+                                </div>
+                                <div class="order-products">
+                                    <div class="product">
+                                        <img src="https://via.placeholder.com/80" alt="بالطو طبي">
+                                        <span>بالطو طبي - أبيض</span>
+                                        <span>×1</span>
+                                    </div>
+                                    <div class="product">
+                                        <img src="https://via.placeholder.com/80" alt="بالطو أكاديمي">
+                                        <span>بالطو أكاديمي - رمادي</span>
+                                        <span>×1</span>
+                                    </div>
+                                </div>
+                                <div class="order-actions">
+                                    <a href="order-details.html" class="view-order">عرض التفاصيل</a>
+                                    <button class="reorder">إعادة الطلب</button>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="orders.html" class="view-all-orders">عرض جميع الطلبات <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="futuristic-footer">
+        <!-- نفس الفوتر من الصفحة الرئيسية -->
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="account.js"></script>
+</body>
+</html>

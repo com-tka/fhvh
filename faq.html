@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأسئلة الشائعة | بالطو</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="futuristic-header">
+        <!-- نفس الهيدر من الصفحة الرئيسية -->
+           <div class="container">
+            <div class="logo">
+                <span class="logo-icon"><i class="fas fa-atom"></i></span>
+                <span class="logo-text">بالطو</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="products.html">منتجاتنا</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+                <button class="cart-btn"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="faq-hero">
+        <div class="container">
+            <h1>الأسئلة الشائعة</h1>
+            <p>إجابات على أكثر الأسئلة شيوعاً من عملائنا</p>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <div class="faq-search">
+                <input type="text" placeholder="ابحث في الأسئلة الشائعة...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            
+            <div class="faq-categories">
+                <h3>تصفح حسب الموضوع:</h3>
+                <div class="categories-grid">
+                    <a href="#orders" class="category-card">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>الطلبات والشحن</span>
+                    </a>
+                    <a href="#returns" class="category-card">
+                        <i class="fas fa-exchange-alt"></i>
+                        <span>الإرجاع والاستبدال</span>
+                    </a>
+                    <a href="#payments" class="category-card">
+                        <i class="fas fa-credit-card"></i>
+                        <span>الدفع والسداد</span>
+                    </a>
+                    <a href="#products" class="category-card">
+                        <i class="fas fa-tshirt"></i>
+                        <span>المنتجات والمقاسات</span>
+                    </a>
+                    <a href="#account" class="category-card">
+                        <i class="fas fa-user"></i>
+                        <span>الحساب والعضوية</span>
+                    </a>
+                    <a href="#other" class="category-card">
+                        <i class="fas fa-question-circle"></i>
+                        <span>أسئلة أخرى</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="faq-accordion">
+                <h2 id="orders">الطلبات والشحن</h2>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>ما هي مدة التوصيل المتوقعة؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>مدة التوصيل تتراوح بين 24-48 ساعة داخل مدينة الرياض، وبين 3-5 أيام لباقي مدن المملكة. قد تختلف المدة حسب المنطقة والظروف اللوجستية.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>هل لديكم خدمة التوصيل السريع؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نعم، لدينا خدمة التوصيل السريع خلال 4 ساعات داخل مدينة الرياض مقابل 50 ريال إضافية. هذه الخدمة متاحة من الأحد إلى الخميس من 8 صباحاً حتى 2 ظهراً.</p>
+                    </div>
+                </div>
+                
+                <h2 id="returns">الإرجاع والاستبدال</h2>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>ما هي سياسة الإرجاع والاستبدال؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>يمكنك إرجاع أو استبدال المنتج خلال 7 أيام من تاريخ الاستلام بشرط أن يكون بحالته الأصلية وغير مستعمل، مع الاحتفاظ بفاتورة الشراء. لا يشمل ذلك المنتجات الشخصية مثل الملابس الداخلية.</p>
+                    </div>
+                </div>
+                
+                <h2 id="payments">الدفع والسداد</h2>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>ما هي طرق الدفع المتاحة؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نحن نقبل الدفع بطرق متعددة تشمل:
+                            <ul>
+                                <li>بطاقات الائتمان (فيزا، ماستركارد، أمريكان إكسبريس)</li>
+                                <li>حسابات PayPal</li>
+                                <li>الدفع عند الاستلام (متاح فقط داخل الرياض)</li>
+                                <li>حوالة بنكية للطلبات الكبيرة</li>
+                            </ul>
+                        </p>
+                    </div>
+                </div>
+                
+                <h2 id="products">المنتجات والمقاسات</h2>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>كيف أختار المقاس المناسب؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نوفر دليل مقاسات مفصل لكل منتج على صفحته. يمكنك قياس محيط الصدر والخصر ومقارنتها مع جدول المقاسات. كما يمكنك التواصل مع خدمة العملاء للحصول على استشارة مجانية لاختيار المقاس المناسب.</p>
+                    </div>
+                </div>
+                
+                <h2 id="account">الحساب والعضوية</h2>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>كيف يمكنني تحديث معلومات حسابي؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>يمكنك تحديث معلومات حسابك من خلال الدخول إلى "حسابي" ثم "معلومات الحساب". يمكنك تغيير كلمة المرور، البريد الإلكتروني، معلومات الاتصال والعنوان من هناك.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-contact">
+                <h3>لم تجد إجابة لسؤالك؟</h3>
+                <p>يمكنك التواصل مع فريق خدمة العملاء وسنسعد بمساعدتك</p>
+                <a href="contact.html" class="contact-btn">اتصل بنا</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="futuristic-footer">
+        <!-- نفس الفوتر من الصفحة الرئيسية -->
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="faq.js"></script>
+</body>
+</html>
